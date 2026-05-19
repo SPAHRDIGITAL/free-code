@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 700px at 18% 0%, rgba(10, 174, 163, 0.10), transparent 55%),
+    radial-gradient(900px 520px at 85% 20%, rgba(36, 38, 54, 0.35), transparent 60%),
+    linear-gradient(180deg, #0c0d16, #0b0c14 45%, #07070c);
+  color: #ececee;
+}
